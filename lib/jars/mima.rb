@@ -24,7 +24,6 @@ module Jars
         load File.join(mima_dir, "slf4j-api-#{SLF4J_VERSION}.jar")
         load File.join(mima_dir, "slf4j-simple-#{SLF4J_VERSION}.jar")
         load File.join(mima_dir, "context-#{MIMA_VERSION}.jar")
-        # bundles commons-logging (used by Apache HttpClient), which logs via SLF4J when available
         load File.join(mima_dir, "standalone-static-uber-#{MIMA_VERSION}.jar")
 
         @@jars_loaded = true # rubocop:disable Style/ClassVars
